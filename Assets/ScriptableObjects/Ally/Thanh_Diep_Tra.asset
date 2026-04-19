@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1cc5b09baef734e4c8e587bc51b24d9b, type: 3}
+  m_Name: Thanh_Diep_Tra
+  m_EditorClassIdentifier: 
+  unitName: "Thanh Di\u1EC7p Tr\xE0"
+  baseMaxHP: 100
+  baseAttack: 25
+  baseSpeed: 15
+  Prefab: {fileID: 963190071302601663, guid: 6e1cb3c166a74c04f8b33e85bb1c4c5b, type: 3}
+  availableSkills:
+  - {fileID: 11400000, guid: 1ce0996e7ecb5ca4382f65ff98bda6cb, type: 2}
+  - {fileID: 11400000, guid: 1874afeed121604438f4421bc5c04c30, type: 2}
+  - {fileID: 11400000, guid: d572fd60931d83041b62300334e57403, type: 2}
